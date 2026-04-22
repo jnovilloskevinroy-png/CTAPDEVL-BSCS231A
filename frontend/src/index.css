@@ -1,0 +1,125 @@
+/* Google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&display=swap');
+
+/* Brand Colors */
+:root {
+  --nav-bg: #1a0a8f; /* Dark Purple/Navy */
+  --footer-bg: #1a0a8f;
+  --body-bg: #f3f4f6;
+  --primary: #5cb85c; /* Green for buttons like 'Login' */
+}
+
+body {
+  background: var(--body-bg);
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header/Navbar Styling */
+header {
+  background: var(--nav-bg);
+  color: #fff;
+  padding: 15px 0;
+}
+
+header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+header a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a.logout-btn {
+  background: var(--primary);
+  padding: 5px 15px;
+  border-radius: 4px;
+}
+
+/* Card Styling (Notes/Features) */
+.note-details, .card {
+  background: #fff;
+  border-radius: 12px;
+  margin: 20px 0;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #e5e7eb;
+}
+
+/* Footer Styling */
+footer {
+  background: var(--footer-bg);
+  color: #fff;
+  padding: 10px 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+.login-btn {
+  background: #5cb85c;
+  color: white !important;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.login-submit-btn {
+  background: #1a0a8f;
+  color: white;
+  border: 0;
+  padding: 10px;
+  font-family: "Poppins";
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.content-layout {
+  display: grid;
+  grid-template-columns: 3fr 1fr; /* 3 parts notes, 1 part form */
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* Ensure the form matches the card styling */
+.create {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #e5e7eb;
+}
+
+.create input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.create button {
+  background: var(--nav-bg);
+  color: white;
+  border: 0;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
